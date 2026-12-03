@@ -33,7 +33,7 @@ public class Main {
             }
 
             for(int i = 0; i < solutionIds.length; i++) {
-                Integer commonIdKey = Collections.max(collectedIds.entrySet(), Map.Entry.comparingByValue()).getKey();
+                Integer commonIdKey = Collections.min(collectedIds.entrySet(), Map.Entry.comparingByValue()).getKey();
                 solutionIds[i] = commonIdKey;
                 collectedIds.remove(commonIdKey);
             }
