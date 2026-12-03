@@ -6,7 +6,7 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
 
-public class Main {
+public class Day1 {
     public static void main(String[] args) {
         String fileName = "resources/day1/" + args[0];
         BufferedReader document;

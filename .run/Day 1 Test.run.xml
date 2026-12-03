@@ -1,6 +1,6 @@
 <component name="ProjectRunConfigurationManager">
   <configuration default="false" name="Day 1 Test" type="Application" factoryName="Application">
-    <option name="MAIN_CLASS_NAME" value="day1.Main" />
+    <option name="MAIN_CLASS_NAME" value="day1.Day1" />
     <module name="adventOfCode2026" />
     <option name="PROGRAM_PARAMETERS" value="test.txt" />
     <method v="2">
